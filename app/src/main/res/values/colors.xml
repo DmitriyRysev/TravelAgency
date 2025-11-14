@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ChatGPT/Grok inspired colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Dark theme colors -->
+    <color name="background_dark">#0d1117</color>
+    <color name="surface_dark">#161b22</color>
+    <color name="card_dark">#21262d</color>
+    <color name="primary_dark">#58a6ff</color>
+    <color name="secondary_dark">#f0f6fc</color>
+    <color name="accent_dark">#238636</color>
+    <color name="text_primary_dark">#f0f6fc</color>
+    <color name="text_secondary_dark">#8b949e</color>
+    <color name="border_dark">#30363d</color>
+    <color name="error_dark">#f85149</color>
+</resources>

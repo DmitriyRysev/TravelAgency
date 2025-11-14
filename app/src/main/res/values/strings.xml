@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Турагентства</string>
+    <string name="empty_list_text">Нет турагентств. Добавьте первое!</string>
+
+    <string-array name="agency_actions">
+        <item>Просмотр</item>
+        <item>Удаление</item>
+        <item>Обновление</item>
+    </string-array>
+</resources>
