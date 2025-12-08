@@ -11,4 +11,9 @@
 
         tools:layout="@layout/fragment_agency_list" />
 
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.example.travelagency.ui.map.MapFragment"
+        android:label="Карта Омска" />
+
 </navigation>

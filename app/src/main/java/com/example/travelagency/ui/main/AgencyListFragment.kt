@@ -27,6 +27,8 @@ import com.example.travelagency.viewmodel.TravelAgencyViewModelFactory
 import kotlinx.coroutines.launch
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.lifecycle.Lifecycle
+import androidx.navigation.fragment.findNavController
+import com.example.travelagency.R
 
 
 class AgencyListFragment : Fragment(), ActionDialogFragment.OnAgencyActionListener {
@@ -181,6 +183,14 @@ class AgencyListFragment : Fragment(), ActionDialogFragment.OnAgencyActionListen
         binding.fabClearComments.setOnClickListener {
             println("🟢 FAB: Clear comments clicked")
             showClearCommentsDialog()
+        }
+
+        // НОВЫЙ: открыть карту (показывает все сохраненные метки Place)
+        binding.fabOpenMap.setOnClickListener {
+            println("🟢 FAB: Open Map clicked")
+            // Переходим на MapFragment через NavController
+            // Убедись, что в nav_graph.xml есть fragment с id = mapFragment
+            findNavController().navigate(R.id.mapFragment)
         }
     }
 

@@ -31,7 +31,6 @@
             android:background="@color/background_dark"
             android:padding="8dp" />
 
-        <!-- ДОБАВЬТЕ ЭТОТ ЭЛЕМЕНТ -->
         <TextView
             android:id="@+id/tvCommentsTitle"
             android:layout_width="match_parent"
@@ -44,7 +43,6 @@
             android:textStyle="bold"
             android:visibility="gone" />
 
-        <!-- ДОБАВЬТЕ ЭТОТ ЭЛЕМЕНТ -->
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/recyclerViewComments"
             android:layout_width="match_parent"
@@ -65,6 +63,20 @@
         android:src="@android:drawable/ic_input_add"
         app:backgroundTint="@color/primary_dark"
         app:tint="@color/white" />
+
+    <!-- FAB: открыть карту (расположен чуть выше основного FAB) -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabOpenMap"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="96dp"
+    android:src="@android:drawable/ic_menu_mylocation"
+    android:contentDescription="Открыть карту Омска"
+    app:backgroundTint="@color/accent_dark"
+    app:tint="@color/white" />
+
 
     <!-- Добавьте этот FAB между существующими -->
     <com.google.android.material.floatingactionbutton.FloatingActionButton
